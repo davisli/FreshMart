@@ -1,0 +1,2 @@
+#Any file or directory listed in this file will be ignored from revision control which means Git will NOT track these files.
+notes.txt
