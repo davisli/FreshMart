@@ -7,3 +7,4 @@ banna | fruit | yes | 1.50
 cherry | fruit | no | 8.00
 durian | fruit | yes | 15.00
 elderberry | fruit | no | 12.00
+clone-banana | fruit | yes | 13.00
